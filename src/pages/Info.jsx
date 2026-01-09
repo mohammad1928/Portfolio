@@ -92,7 +92,7 @@ export default function Info() {
   ]);
 
   return (
-    // Here we gonna add animation
+    // Here we gonna add animation first change
     // change the main color for home page
     <div>
       <section id="info" className="flex flex-col md:flex-row justify-around items-center pt-30">
