@@ -92,6 +92,7 @@ export default function Info() {
   ]);
 
   return (
+    // Here we gonna add animation
     <div>
       <section id="info" className="flex flex-col md:flex-row justify-around items-center pt-30">
         <div>
